@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- =============================================
+         PAGE SETTINGS
+         ============================================= -->
+
+    <meta charset="UTF-8">
+
+    <!-- Responsive screen settings -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Search engine description -->
+    <meta name="description" content="Research publication by Dilip Kumar Sah.">
+
+    <meta name="author" content="Dilip Kumar Sah">
+
+    <meta name="theme-color" content="#0b1929">
+
+    <!-- JavaScript can update this title
+         depending on the selected publication. -->
+
+    <title>Research Paper | Dilip Kumar Sah</title>
+
+    <link rel="canonical" href="https://dilipksah.com.np/publications.html">
+
+    <!-- Website icon -->
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+    <!-- Shared CSS stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+
+    <!-- =============================================
+         JAVASCRIPT FILES
+         ============================================= -->
+
+    <!-- Academic profile and publication data -->
+    <script src="js/data.js" defer></script>
+
+    <!-- Navigation and footer -->
+    <script src="js/main.js" defer></script>
+
+    <!-- Research paper selection and redirection -->
+    <script src="js/publications.js" defer></script>
+
+</head>
+
+
+<body data-page="publication-detail">
+
+    <!-- Accessibility link -->
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Shared navigation -->
+    <div id="site-header"></div>
+
+
+    <main id="main">
+
+        <section class="page-hero section-shell">
+
+            <!-- Section introduction -->
+            <p class="eyebrow">
+
+                <span class="eyebrow-line"></span>
+
+                Research paper
+
+            </p>
+
+
+            <!-- =============================================
+                 PUBLICATION DETAIL CONTAINER
+                 ============================================= -->
+
+            <!-- JavaScript identifies the selected paper
+                 using its unique ID.
+
+                 If the paper has an external URL,
+                 the visitor is redirected to that URL.
+
+                 Otherwise, available information about
+                 the research paper is displayed here. -->
+
+            <div
+                id="publication-detail"
+                class="publication-detail"
+            >
+
+                <p class="loading-note">
+
+                    Opening research paper…
+
+                </p>
+
+            </div>
+
+            <!-- Alternative navigation if JavaScript is disabled -->
+            <noscript>
+                <a href="publications.html">Return to publications</a>
+            </noscript>
+
+        </section>
+
+    </main>
+
+
+    <!-- Shared footer -->
+    <div id="site-footer"></div>
+
+</body>
+</html>

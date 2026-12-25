@@ -1,0 +1,913 @@
+
+<!DOCTYPE html>
+
+<!-- Declares that the document uses HTML5. -->
+
+<html lang="en">
+
+<!-- Specifies English as the primary language of the website. -->
+
+<head>
+
+    <!-- =============================================
+         SECTION 1: WEBSITE SETTINGS AND METADATA
+         ============================================= -->
+
+    <!-- Allows the browser to display special characters,
+         mathematical symbols and different languages. -->
+    <meta charset="UTF-8">
+
+    <!-- Sets the page width according to the device width.
+         Essential for responsive website development. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Website description for search engines.
+         Helps Google understand what this website is about. -->
+    <meta name="description" content="Academic portfolio of Dilip Kumar Sah, Assistant Lecturer at Patan Multiple Campus, Tribhuvan University, Nepal. Research interests include Fixed Point Theory and Nonlinear Analysis.">
+
+    <!-- Identifies the author of the website content. -->
+    <meta name="author" content="Dilip Kumar Sah">
+
+    <!-- Sets the browser theme colour on supported devices.
+         This hexadecimal colour represents midnight navy. -->
+    <meta name="theme-color" content="#0b1929">
+
+    <!-- Title displayed on the browser tab and in search results. -->
+    <title>Dilip Kumar Sah | Mathematics Researcher & Assistant Lecturer</title>
+
+    <!-- Specifies the preferred official homepage URL.
+         Helps search engines avoid duplicate URL issues. -->
+    <link rel="canonical" href="https://dilipksah.com.np/">
+
+    <!-- Favicon: Small website icon displayed on the browser tab.
+         SVG is a vector image format that stays sharp when resized. -->
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+    <!-- Connects this HTML file to our external CSS stylesheet.
+
+         All major visual styling, including colours, fonts,
+         spacing, layouts and responsiveness, is defined there. -->
+    <link rel="stylesheet" href="css/style.css">
+
+
+    <!-- =============================================
+         SECTION 2: JAVASCRIPT CONNECTIONS
+         ============================================= -->
+
+    <!-- Loads the academic data, including profile information,
+         publications and research collaborators. -->
+    <script src="js/data.js" defer></script>
+
+    <!-- Loads shared website functionality such as:
+         - Navigation bar
+         - Footer
+         - Mobile navigation
+         - Photograph placeholder handling -->
+    <script src="js/main.js" defer></script>
+
+    <!-- Loads the functions responsible for displaying
+         selected research publications on the homepage. -->
+    <script src="js/publications.js" defer></script>
+
+    <!-- The defer attribute tells the browser to download
+         JavaScript while parsing HTML, but execute it only
+         after the HTML document has been parsed.
+
+         These scripts execute in their listed order.
+         This allows publications.js to access data.js. -->
+
+
+    <!-- =============================================
+         SECTION 3: STRUCTURED DATA FOR SEO
+         ============================================= -->
+
+    <!-- JSON-LD stands for JavaScript Object Notation
+         for Linked Data.
+
+         It provides structured information to search engines
+         about the person represented by this website.
+
+         This information is not displayed as visible content.
+
+         IMPORTANT:
+         Do not put JavaScript or HTML comments inside the
+         JSON object because standard JSON does not support comments. -->
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Dilip Kumar Sah",
+        "jobTitle": "Assistant Lecturer",
+        "affiliation": {
+            "@type": "CollegeOrUniversity",
+            "name": "Patan Multiple Campus, Tribhuvan University"
+        },
+        "url": "https://dilipksah.com.np/",
+        "description": "Mathematician and researcher interested in Fixed Point Theory and Nonlinear Analysis."
+    }
+    </script>
+
+
+    <!-- =============================================
+         SECTION 4: SOCIAL MEDIA METADATA
+         ============================================= -->
+
+    <!-- Open Graph metadata controls information that may
+         appear when the website is shared on social media
+         platforms such as Facebook and LinkedIn. -->
+
+    <!-- Specifies that this page represents a website. -->
+    <meta property="og:type" content="website">
+
+    <!-- Title displayed in social media link previews. -->
+    <meta property="og:title" content="Dilip Kumar Sah | Academic Portfolio">
+
+    <!-- Description displayed in social media link previews. -->
+    <meta property="og:description" content="Mathematics, research and teaching at Tribhuvan University, Nepal.">
+
+    <!-- Official URL associated with the social media preview. -->
+    <meta property="og:url" content="https://dilipksah.com.np/">
+
+</head>
+
+
+<!-- =============================================
+     SECTION 5: WEBSITE BODY
+     ============================================= -->
+
+<!-- Everything visible on the website is placed inside body.
+
+     data-page="home" is a custom HTML attribute.
+
+     main.js uses this value to identify the current page
+     and highlight Home in the navigation menu. -->
+
+<body data-page="home">
+
+
+    <!-- Accessibility link that allows keyboard users
+         to skip the navigation and access the main content. -->
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+
+    <!-- Empty container for the shared navigation bar.
+
+         main.js automatically inserts the header here.
+
+         To modify the navigation across the entire website,
+         edit js/main.js. -->
+
+    <div id="site-header"></div>
+
+
+    <!-- =============================================
+         SECTION 6: MAIN WEBSITE CONTENT
+         ============================================= -->
+
+    <!-- The main tag contains the primary content of this page.
+
+         id="main" provides a unique identifier and serves
+         as the destination for the Skip to content link. -->
+
+    <main id="main">
+
+
+        <!-- =============================================
+             SECTION 7: HOMEPAGE HERO
+             ============================================= -->
+
+        <!-- The hero is the first major section visitors see.
+
+             It contains two main columns:
+
+             Left column: Name, designation and introduction.
+             Right column: Professional photograph.
+
+             hero: Controls the hero layout and appearance.
+             section-shell: Controls content width and margins.
+
+             CSS makes these columns stack vertically
+             on smaller mobile screens. -->
+
+        <section class="hero section-shell">
+
+
+            <!-- -----------------------------------------
+                 LEFT COLUMN: INTRODUCTION
+                 ----------------------------------------- -->
+
+            <div class="hero-copy">
+
+
+                <!-- Small introductory label above the name.
+
+                     The empty span creates a decorative
+                     horizontal line using CSS. -->
+
+                <p class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    Mathematics · Research · Teaching
+                </p>
+
+
+                <!-- Main heading of the entire homepage.
+
+                     h1 is the most important page heading.
+
+                     The span allows the surname "Sah"
+                     to be styled separately in coral. -->
+
+                <h1>Dilip Kumar <span>Sah</span></h1>
+
+
+                <!-- Professional designation.
+
+                     Change this text if his official
+                     designation changes in the future. -->
+
+                <p class="hero-role">
+                    Assistant Lecturer · Mathematics
+                </p>
+
+
+                <!-- Institutional affiliation.
+
+                     br creates a line break between
+                     the campus and university names. -->
+
+                <p class="hero-affiliation">
+                    Patan Multiple Campus<br>
+                    Tribhuvan University · Nepal
+                </p>
+
+
+                <!-- Short academic introduction.
+
+                     This paragraph gives visitors a quick
+                     overview of his research specialization. -->
+
+                <p class="hero-intro">
+                    Mathematician and researcher pursuing doctoral work in Fixed Point Theory and its
+                    applications, with particular interests in Nonlinear Analysis and generalized metric spaces.
+                </p>
+
+
+                <!-- -----------------------------------------
+                     HERO ACTION BUTTONS
+                     ----------------------------------------- -->
+
+                <!-- Groups the two main navigation links
+                     displayed below the introduction. -->
+
+                <div class="hero-actions">
+
+
+                    <!-- Primary action button.
+
+                         href specifies the destination page.
+
+                         button applies the general button styling.
+
+                         button-coral applies the coral background.
+
+                         aria-hidden hides the decorative arrow
+                         from screen readers. -->
+
+                    <a class="button button-coral" href="research.html">
+                        Explore research
+                        <span aria-hidden="true">↗</span>
+                    </a>
+
+
+                    <!-- Secondary action link that directs
+                         visitors to the Publications page. -->
+
+                    <a class="text-link" href="publications.html">
+                        View publications
+                        <span aria-hidden="true">→</span>
+                    </a>
+
+                </div>
+
+
+                <!-- -----------------------------------------
+                     ACADEMIC CREDENTIALS
+                     ----------------------------------------- -->
+
+                <!-- Displays three short academic credentials.
+
+                     Each div represents one credential.
+
+                     strong identifies important text and
+                     usually displays it in bold.
+
+                     span contains its supporting description. -->
+
+                <div class="hero-credentials">
+
+
+                    <!-- Completed master's degree. -->
+
+                    <div>
+                        <strong>M.Sc.</strong>
+                        <span>Mathematics</span>
+                    </div>
+
+
+                    <!-- Current doctoral research status.
+
+                         PhD Scholar does not mean that the
+                         doctoral degree has been completed. -->
+
+                    <div>
+                        <strong>PhD</strong>
+                        <span>Scholar</span>
+                    </div>
+
+
+                    <!-- University affiliation. -->
+
+                    <div>
+                        <strong>TU</strong>
+                        <span>Tribhuvan University</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- End of the left hero column. -->
+
+
+            <!-- -----------------------------------------
+                 RIGHT COLUMN: PROFESSIONAL PHOTOGRAPH
+                 ----------------------------------------- -->
+
+            <div class="hero-visual">
+
+
+                <!-- Photograph container.
+
+                     CSS controls its border, size,
+                     background and aspect ratio. -->
+
+                <div class="portrait-frame">
+
+
+                    <!-- PROFESSIONAL PHOTOGRAPH
+
+                         src: Specifies the image file location.
+
+                         alt: Provides alternative text for
+                         accessibility and image identification.
+
+                         class: Connects the image to CSS
+                         and JavaScript.
+
+                         HOW TO CHANGE THE PHOTOGRAPH:
+
+                         1. Open the assets/images folder.
+                         2. Add the professional photograph.
+                         3. Update src with its exact filename. -->
+
+                    <img
+                        class="profile-portrait"
+                        src="assets/images/pic.jpeg"
+                        alt="Portrait of Dilip Kumar Sah"
+                    >
+
+
+                    <!-- Photograph placeholder.
+
+                         If the actual image cannot be loaded,
+                         the DS placeholder remains visible.
+
+                         When the image loads successfully,
+                         main.js adds the has-photo class,
+                         which allows CSS to show the image
+                         and hide this placeholder. -->
+
+                    <div class="portrait-placeholder" aria-hidden="true">
+
+
+                        <!-- Initials of Dilip Kumar Sah. -->
+                        <span>DS</span>
+
+
+                        <!-- Small supporting label. -->
+                        <small>Professional portrait</small>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Photograph caption displayed below the frame. -->
+
+                <div class="portrait-caption">
+
+
+                    <!-- Small decorative coral circle.
+                         Its appearance is created using CSS. -->
+
+                    <span class="caption-dot"></span>
+
+
+                    <!-- Text displayed next to the circle. -->
+
+                    <span>Academic profile · Nepal</span>
+
+                </div>
+
+
+                <!-- Decorative circular orbit elements.
+
+                     These empty div elements contain no text.
+
+                     CSS gives them a circular shape, border,
+                     size and position.
+
+                     They provide a subtle geometric appearance
+                     around the professional photograph. -->
+
+                <div class="hero-orbit orbit-one"></div>
+                <div class="hero-orbit orbit-two"></div>
+
+            </div>
+
+            <!-- End of the right hero column. -->
+
+        </section>
+
+        <!-- End of homepage hero section. -->
+
+
+        <!-- =============================================
+             SECTION 8: ACADEMIC INTRODUCTION BAND
+             ============================================= -->
+
+        <!-- Creates a contrasting light-coloured section
+             immediately below the hero. -->
+
+        <section class="intro-band">
+
+
+            <!-- section-shell controls the content width.
+
+                 intro-band-inner controls the layout of
+                 the label, statement and circular link. -->
+
+            <div class="section-shell intro-band-inner">
+
+
+                <!-- Small introductory label.
+
+                     eyebrow-dark applies a darker accent colour
+                     suitable for the light background. -->
+
+                <p class="eyebrow eyebrow-dark">
+                    Academic profile
+                </p>
+
+
+                <!-- Academic statement.
+
+                     The em tag provides emphasis and is
+                     normally displayed in italic text. -->
+
+                <p class="intro-statement">
+                    Exploring the foundations of
+                    <em>fixed point theory</em>
+                    and the structures that extend
+                    classical metric spaces.
+                </p>
+
+
+                <!-- Circular arrow link to the About page.
+
+                     aria-label provides a descriptive name
+                     for screen readers because the link
+                     contains only an arrow symbol. -->
+
+                <a
+                    class="round-arrow"
+                    href="about.html"
+                    aria-label="Read academic biography"
+                >↗</a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =============================================
+             SECTION 9: RESEARCH INTERESTS
+             ============================================= -->
+
+        <!-- Introduces three primary mathematical research areas.
+
+             section provides vertical spacing.
+
+             section-shell controls width and alignment. -->
+
+        <section class="section section-shell">
+
+
+            <!-- -----------------------------------------
+                 RESEARCH SECTION HEADING
+                 ----------------------------------------- -->
+
+            <!-- Groups the section title and the link
+                 to the complete Research page. -->
+
+            <div class="section-heading">
+
+                <div>
+
+
+                    <!-- Small section label. -->
+
+                    <p class="eyebrow">
+                        <span class="eyebrow-line"></span>
+                        Research directions
+                    </p>
+
+
+                    <!-- Secondary heading.
+
+                         muted-heading applies a softer colour
+                         to the second line. -->
+
+                    <h2>
+                        Mathematical ideas.<br>
+                        <span class="muted-heading">
+                            Generalized perspectives.
+                        </span>
+                    </h2>
+
+                </div>
+
+
+                <!-- Link to the full Research page. -->
+
+                <a class="text-link" href="research.html">
+                    All research interests
+                    <span aria-hidden="true">→</span>
+                </a>
+
+            </div>
+
+
+            <!-- -----------------------------------------
+                 RESEARCH GRID
+                 ----------------------------------------- -->
+
+            <!-- CSS Grid arranges these research cards.
+
+                 Desktop: Three columns.
+                 Mobile: Cards stack vertically.
+
+                 Each article contains one independent
+                 research topic.
+
+                 HOW TO ADD ANOTHER RESEARCH TOPIC:
+
+                 Copy an existing article and change its
+                 index, heading, description and link. -->
+
+            <div class="research-grid">
+
+
+                <!-- RESEARCH CARD 1: FIXED POINT THEORY -->
+
+                <article class="research-card">
+
+
+                    <!-- Research card number and category. -->
+
+                    <span class="card-index">01 / THEORY</span>
+
+
+                    <!-- Name of the research area. -->
+
+                    <h3>Fixed Point Theory</h3>
+
+
+                    <!-- Short explanation of the research area. -->
+
+                    <p>
+                        Existence and uniqueness of fixed points and common fixed points for families of self-mappings.
+                    </p>
+
+
+                    <!-- Links directly to a specific section
+                         inside research.html.
+
+                         #fixed-point targets the element
+                         whose id is fixed-point. -->
+
+                    <a
+                        href="research.html#fixed-point"
+                        class="card-arrow"
+                        aria-label="Explore Fixed Point Theory"
+                    >↗</a>
+
+                </article>
+
+
+                <!-- RESEARCH CARD 2: NONLINEAR ANALYSIS -->
+
+                <article class="research-card">
+
+                    <!-- Card number and category. -->
+                    <span class="card-index">02 / ANALYSIS</span>
+
+                    <!-- Research topic heading. -->
+                    <h3>Nonlinear Analysis</h3>
+
+                    <!-- Short research description. -->
+                    <p>
+                        Generalized contractive conditions, compatibility concepts and nonlinear mapping principles.
+                    </p>
+
+                    <!-- Opens the Nonlinear Analysis
+                         section of research.html. -->
+
+                    <a
+                        href="research.html#nonlinear-analysis"
+                        class="card-arrow"
+                        aria-label="Explore Nonlinear Analysis"
+                    >↗</a>
+
+                </article>
+
+
+                <!-- RESEARCH CARD 3: GENERALIZED METRIC SPACES -->
+
+                <article class="research-card">
+
+                    <!-- Card number and category. -->
+                    <span class="card-index">03 / STRUCTURES</span>
+
+                    <!-- Research topic heading. -->
+                    <h3>Generalized Metric Spaces</h3>
+
+                    <!-- Short research description. -->
+                    <p>
+                        Metric, parametric, controlled and probabilistic metric structures and their extensions.
+                    </p>
+
+                    <!-- Opens the generalized metric spaces
+                         section of research.html. -->
+
+                    <a
+                        href="research.html#generalized-metrics"
+                        class="card-arrow"
+                        aria-label="Explore generalized metric spaces"
+                    >↗</a>
+
+                </article>
+
+            </div>
+
+            <!-- End of the research grid. -->
+
+        </section>
+
+        <!-- End of the research interests section. -->
+
+
+        <!-- =============================================
+             SECTION 10: SELECTED PUBLICATIONS
+             ============================================= -->
+
+        <!-- Displays selected research records on the homepage.
+
+             publication-preview controls the midnight navy
+             background and section spacing. -->
+
+        <section class="publication-preview">
+
+
+            <!-- Keeps the publication content aligned
+                 with the other website sections. -->
+
+            <div class="section-shell">
+
+
+                <!-- -----------------------------------------
+                     PUBLICATION SECTION HEADING
+                     ----------------------------------------- -->
+
+                <!-- section-heading-light provides heading
+                     styling suitable for a dark background. -->
+
+                <div class="section-heading section-heading-light">
+
+                    <div>
+
+
+                        <!-- Small introductory label. -->
+
+                        <p class="eyebrow">
+                            <span class="eyebrow-line"></span>
+                            Research output
+                        </p>
+
+
+                        <!-- Publication section heading. -->
+
+                        <h2>
+                            Selected research<br>
+                            <span class="muted-heading">
+                                and manuscripts.
+                            </span>
+                        </h2>
+
+                    </div>
+
+
+                    <!-- Opens the complete Publications page.
+
+                         text-link-light provides lighter text
+                         for readability on the dark background. -->
+
+                    <a
+                        class="text-link text-link-light"
+                        href="publications.html"
+                    >
+                        Browse research records
+                        <span aria-hidden="true">→</span>
+                    </a>
+
+                </div>
+
+
+                <!-- -----------------------------------------
+                     DYNAMIC PUBLICATION CONTAINER
+                     ----------------------------------------- -->
+
+                <!-- This is where JavaScript inserts selected
+                     research publications automatically.
+
+                     The research data is stored in js/data.js.
+
+                     The rendering function is located in
+                     js/publications.js.
+
+                     id="home-publications" allows JavaScript
+                     to find this specific HTML element.
+
+                     home-publication-list controls the
+                     appearance of the generated records.
+
+                     To update the displayed research records,
+                     edit js/data.js rather than this container. -->
+
+                <div id="home-publications" class="home-publication-list">
+
+
+                    <!-- Temporary loading message.
+
+                         publications.js replaces this message
+                         with the generated publication records. -->
+
+                    <p class="loading-note">
+                        Loading research records…
+                    </p>
+
+                </div>
+
+
+                <!-- Academic verification notice.
+
+                     This prevents unverified manuscripts
+                     from being mistaken for published articles. -->
+
+                <p class="data-note data-note-dark">
+                    Publication metadata and status are being verified. Records are not presented as published unless confirmed.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- End of selected publications section. -->
+
+
+        <!-- =============================================
+             SECTION 11: SHORT BIOGRAPHY / ABOUT PREVIEW
+             ============================================= -->
+
+        <!-- Provides a short academic biography near the
+             bottom of the homepage.
+
+             about-teaser controls its two-column layout. -->
+
+        <section class="section section-shell about-teaser">
+
+
+            <!-- Decorative academic initials.
+
+                 The span allows the full stop to be
+                 displayed in a different colour.
+
+                 This is a decorative design element,
+                 not the professional photograph. -->
+
+<!-- Father's professional photograph in the About section -->
+<div class="about-teaser-mark">
+
+    <img
+        src="assets/images/dilip-kumar-sah.jpg.png"
+        alt="Professional portrait of Dilip Kumar Sah"
+        class="about-teaser-photo"
+    >
+
+</div>
+
+
+
+            <!-- Container for the short academic biography. -->
+
+            <div class="about-teaser-copy">
+
+
+                <!-- Small section label. -->
+
+                <p class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    About
+                </p>
+
+
+                <!-- Short biography section heading. -->
+
+                <h2>
+                    Research shaped by<br>
+                    <span class="muted-heading">
+                        mathematical curiosity.
+                    </span>
+                </h2>
+
+
+                <!-- Academic biography summary.
+
+                     For the complete biography,
+                     visitors can open about.html. -->
+
+                <p>
+                    Dilip Kumar Sah is an Assistant Lecturer at Patan Multiple Campus, Tribhuvan University, and a PhD Scholar at the Central Department of Mathematics, Tribhuvan University.
+                </p>
+
+
+                <!-- Outlined button linking to the About page.
+
+                     button provides general button styling.
+
+                     button-outline provides the border
+                     and transparent background. -->
+
+                <a class="button button-outline" href="about.html">
+                    Read biography
+                    <span aria-hidden="true">↗</span>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- End of the short biography section. -->
+
+
+    </main>
+
+    <!-- End of the main homepage content. -->
+
+
+    <!-- =============================================
+         SECTION 12: WEBSITE FOOTER
+         ============================================= -->
+
+    <!-- Empty container for the shared website footer.
+
+         JavaScript automatically inserts the footer here.
+
+         This allows every HTML page to use the same footer
+         without repeating its entire source code.
+
+         To modify the footer across the website,
+         edit js/main.js. -->
+
+    <div id="site-footer"></div>
+
+
+</body>
+
+<!-- End of the visible website content. -->
+
+</html>
+
+<!-- END OF INDEX.HTML -->

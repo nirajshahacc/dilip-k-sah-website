@@ -1,0 +1,551 @@
+
+<!DOCTYPE html>
+
+<!-- Declares that this document uses HTML5 -->
+
+<html lang="en">
+
+<!-- The lang attribute tells browsers and search engines
+     that the primary language of this website is English. -->
+
+<head>
+
+    <!-- =============================================
+         SECTION 1: WEBSITE SETTINGS AND METADATA
+         ============================================= -->
+
+    <!-- UTF-8 allows the browser to display letters,
+         mathematical symbols and special characters correctly. -->
+    <meta charset="UTF-8">
+
+    <!-- Makes the website responsive on mobile phones,
+         tablets and desktop computers. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Description of this page for search engines such as Google.
+         This may appear in Google search results. -->
+    <meta name="description" content="Biography, academic qualifications and professional profile of Dilip Kumar Sah.">
+
+    <!-- Identifies the author of the website content. -->
+    <meta name="author" content="Dilip Kumar Sah">
+
+    <!-- Sets the browser theme colour on supported devices.
+         #0b1929 is our midnight navy colour. -->
+    <meta name="theme-color" content="#0b1929">
+
+    <!-- Title displayed on the browser tab.
+         This is also important for search engine optimization (SEO). -->
+    <title>About | Dilip Kumar Sah</title>
+
+    <!-- Tells search engines the preferred official URL of this page.
+         Useful for avoiding duplicate content issues. -->
+    <link rel="canonical" href="https://dilipksah.com.np/about.html">
+
+    <!-- Favicon: The small website icon displayed in the browser tab. -->
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+    <!-- Connects this HTML page to our external CSS stylesheet.
+         All colours, fonts, spacing and layouts are controlled
+         through this CSS file. -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Loads the JavaScript file containing academic information,
+         publications and collaborator data. -->
+    <script src="js/data.js" defer></script>
+
+    <!-- Loads the main JavaScript file responsible for navigation,
+         footer, mobile menu and photograph handling.
+
+         The defer attribute allows HTML parsing to finish
+         before JavaScript is executed. -->
+    <script src="js/main.js" defer></script>
+
+</head>
+
+
+<!-- =============================================
+     SECTION 2: WEBSITE BODY
+     ============================================= -->
+
+<!-- Everything visible on the webpage is placed inside the body.
+
+     data-page="about" is a custom HTML data attribute.
+     JavaScript uses it to identify the current page and
+     highlight the About link in the navigation menu. -->
+
+<body data-page="about">
+
+
+    <!-- =============================================
+         SECTION 3: ACCESSIBILITY AND NAVIGATION
+         ============================================= -->
+
+    <!-- Accessibility link for keyboard and screen-reader users.
+         Clicking it skips the navigation and moves to the main content.
+
+         href="#main" connects this link to the element with id="main". -->
+    <a class="skip-link" href="#main">Skip to content</a>
+
+
+    <!-- Empty container for the website header.
+
+         main.js automatically inserts the navigation bar here.
+         This allows us to reuse the same header on every page
+         instead of repeatedly writing the same HTML code. -->
+    <div id="site-header"></div>
+
+
+    <!-- =============================================
+         SECTION 4: MAIN PAGE CONTENT
+         ============================================= -->
+
+    <!-- The main tag contains the primary content of this page.
+         It also helps search engines and screen readers understand
+         the structure of the website. -->
+
+    <main id="main">
+
+
+        <!-- =============================================
+             SECTION 5: ABOUT PAGE HERO
+             ============================================= -->
+
+        <!-- The hero is the introductory section at the top of the page.
+
+             page-hero: Controls the hero appearance.
+             section-shell: Controls the content width and margins.
+
+             Both CSS classes are defined in css/style.css. -->
+
+        <section class="page-hero section-shell">
+
+            <!-- Eyebrow: A small introductory label above the heading.
+
+                 The empty span creates a decorative horizontal line
+                 using CSS. -->
+            <p class="eyebrow">
+                <span class="eyebrow-line"></span>
+                About the researcher
+            </p>
+
+            <!-- h1 is the main heading of this page.
+
+                 br creates a line break.
+                 span allows the second line to have different styling. -->
+            <h1>
+                Academic journey.<br>
+                <span>Mathematical inquiry.</span>
+            </h1>
+
+            <!-- Short introductory description of the About page. -->
+            <p class="page-lead">
+                A profile of academic work, research interests and university teaching.
+            </p>
+
+        </section>
+
+
+        <!-- =============================================
+             SECTION 6: PHOTOGRAPH AND BIOGRAPHY
+             ============================================= -->
+
+        <!-- This section contains two columns:
+
+             Left column: Professional photograph.
+             Right column: Academic biography.
+
+             The about-layout CSS class creates the two-column layout.
+             On smaller screens, CSS stacks these columns vertically. -->
+
+        <section class="section section-shell about-layout">
+
+
+            <!-- -----------------------------------------
+                 LEFT COLUMN: PROFESSIONAL PHOTOGRAPH
+                 ----------------------------------------- -->
+
+            <div class="about-photo-column">
+
+                <!-- Container controlling the photograph's size,
+                     border, background and aspect ratio. -->
+                <div class="about-photo-frame">
+
+                    <!-- Professional photograph.
+
+                         src: Location of the image file.
+                         alt: Alternative text for accessibility.
+                         class: Connects the image to CSS and JavaScript.
+
+                         HOW TO CHANGE THE PHOTO:
+                         Place your new photograph inside assets/images/
+                         and update the src attribute if necessary. -->
+
+                    <img
+                        class="profile-portrait"
+                        src="assets/images/dilip-kumar-sah.jpg.png"
+                        alt="Portrait of Dilip Kumar Sah"
+                    >
+
+
+                    <!-- Photograph placeholder.
+
+                         If the actual photograph is missing or cannot
+                         be loaded, JavaScript and CSS keep this
+                         placeholder visible.
+
+                         aria-hidden="true" hides this decorative
+                         placeholder from screen readers. -->
+
+                    <div class="portrait-placeholder" aria-hidden="true">
+
+                        <!-- Initials of Dilip Kumar Sah. -->
+                        <span>DS</span>
+
+                        <!-- Small text below the initials. -->
+                        <small>Professional portrait</small>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Caption displayed below the photograph.
+                     You can change this text directly. -->
+
+                <div class="photo-note">
+                    Dilip Kumar Sah · Mathematics
+                </div>
+
+            </div>
+
+
+            <!-- -----------------------------------------
+                 RIGHT COLUMN: ACADEMIC BIOGRAPHY
+                 ----------------------------------------- -->
+
+            <!-- The prose class controls paragraph spacing,
+                 typography, text colour and readability. -->
+
+            <div class="prose">
+
+                <!-- Small section label. -->
+                <p class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    Biography
+                </p>
+
+
+                <!-- Main biography heading.
+                     h2 represents a second-level heading. -->
+
+                <h2>A mathematician and university teacher.</h2>
+
+
+                <!-- Biography paragraph 1:
+                     Professional identity and qualifications. -->
+
+                <p>
+                    Dilip Kumar Sah is a mathematician, researcher and Assistant Lecturer at Patan Multiple Campus, Tribhuvan University, Nepal. He holds an M.Sc. degree in Mathematics and is pursuing doctoral research at the Central Department of Mathematics, Tribhuvan University.
+                </p>
+
+
+                <!-- Biography paragraph 2:
+                     Primary research specialization. -->
+
+                <p>
+                    His research focuses on Fixed Point Theory and its applications, particularly in Nonlinear Analysis and generalized metric spaces. His work explores extensions and generalizations of classical metric spaces, probabilistic metric spaces, parametric metric spaces and controlled parametric metric spaces.
+                </p>
+
+
+                <!-- Biography paragraph 3:
+                     Specialized mathematical research interests. -->
+
+                <p>
+                    His research interests include the development of contractive conditions, compatibility concepts, weak compatibility of mappings and common fixed-point theorems. He is also interested in exploring applications of fixed-point principles to nonlinear problems.
+                </p>
+
+
+                <!-- Temporary academic verification notice.
+
+                     The strong tag emphasizes important text
+                     and normally displays it in bold.
+
+                     This notice can be removed once the academic
+                     information has been fully verified. -->
+
+                <p class="accuracy-note">
+                    <strong>Profile accuracy:</strong>
+                    This biography uses the academic information currently supplied. Additional dates, awards and qualifications will be added only after confirmation.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =============================================
+             SECTION 7: EDUCATION AND ACADEMIC CAREER
+             ============================================= -->
+
+        <!-- The soft-section class provides a light background,
+             creating a visual separation from the previous section. -->
+
+        <section class="soft-section">
+
+
+            <!-- Keeps the content aligned with other website sections
+                 and prevents it from extending across the full screen. -->
+
+            <div class="section-shell">
+
+
+                <!-- -----------------------------------------
+                     EDUCATION SECTION HEADING
+                     ----------------------------------------- -->
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <!-- Small introductory label. -->
+                        <p class="eyebrow">
+                            <span class="eyebrow-line"></span>
+                            Academic background
+                        </p>
+
+
+                        <!-- Section heading with a line break.
+
+                             muted-heading gives the second line
+                             a softer text colour through CSS. -->
+
+                        <h2>
+                            Education &<br>
+                            <span class="muted-heading">
+                                appointments.
+                            </span>
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =============================================
+                     SECTION 8: ACADEMIC TIMELINE
+                     ============================================= -->
+
+                <!-- The timeline container groups all academic
+                     qualifications and professional appointments.
+
+                     Each article represents one independent entry.
+                     CSS creates the vertical line and circular markers.
+
+                     HOW TO ADD A NEW QUALIFICATION:
+                     Copy an existing article block and change its
+                     heading, description and date. -->
+
+                <div class="timeline">
+
+
+                    <!-- -----------------------------------------
+                         TIMELINE ITEM 1: PhD SCHOLAR
+                         ----------------------------------------- -->
+
+                    <article class="timeline-item">
+
+                        <!-- Decorative circular timeline marker.
+                             Its shape and colour come from CSS. -->
+                        <span class="timeline-marker"></span>
+
+
+                        <!-- Container for the timeline text. -->
+
+                        <div>
+
+                            <!-- Category of the academic entry. -->
+                            <p class="timeline-label">
+                                Current research
+                            </p>
+
+
+                            <!-- Title of the academic qualification. -->
+                            <h3>PhD Scholar in Mathematics</h3>
+
+
+                            <!-- Institution and affiliation. -->
+                            <p>
+                                Central Department of Mathematics, Tribhuvan University, Kathmandu, Nepal.
+                            </p>
+
+
+                            <!-- Academic period.
+                                 Update this when the dates are confirmed. -->
+
+                            <span class="timeline-date">
+                                Period: to be confirmed
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- -----------------------------------------
+                         TIMELINE ITEM 2: ASSISTANT LECTURER
+                         ----------------------------------------- -->
+
+                    <article class="timeline-item">
+
+                        <!-- Decorative timeline circle. -->
+                        <span class="timeline-marker"></span>
+
+                        <div>
+
+                            <!-- Category of professional experience. -->
+                            <p class="timeline-label">
+                                Professional appointment
+                            </p>
+
+
+                            <!-- Official professional designation. -->
+                            <h3>Assistant Lecturer</h3>
+
+
+                            <!-- Department and university affiliation. -->
+                            <p>
+                                Department of Mathematics, Patan Multiple Campus, Tribhuvan University, Nepal.
+                            </p>
+
+
+                            <!-- Employment period.
+                                 Replace this with the confirmed
+                                 appointment year or exact date. -->
+
+                            <span class="timeline-date">
+                                Serving since 2021 BS · Exact appointment date to be verified
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- -----------------------------------------
+                         TIMELINE ITEM 3: MASTER'S DEGREE
+                         ----------------------------------------- -->
+
+                    <article class="timeline-item">
+
+                        <!-- Decorative timeline circle. -->
+                        <span class="timeline-marker"></span>
+
+                        <div>
+
+                            <!-- Category of qualification. -->
+                            <p class="timeline-label">
+                                Academic qualification
+                            </p>
+
+
+                            <!-- Completed academic degree. -->
+                            <h3>M.Sc. Mathematics</h3>
+
+
+                            <!-- Description of the qualification. -->
+                            <p>
+                                Master's degree in Mathematics. Institution and completion year can be added after confirmation.
+                            </p>
+
+
+                            <!-- Replace with the confirmed
+                                 graduation or completion year. -->
+
+                            <span class="timeline-date">
+                                Completion details to be confirmed
+                            </span>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <!-- End of academic timeline. -->
+
+            </div>
+
+            <!-- End of section-shell container. -->
+
+        </section>
+
+
+        <!-- =============================================
+             SECTION 9: MATHEMATICAL PERSPECTIVE
+             ============================================= -->
+
+        <!-- This section provides a decorative academic statement
+             near the bottom of the About page. -->
+
+        <section class="section section-shell">
+
+
+            <!-- The quote-panel class controls the navy background,
+                 padding, text colour and typography. -->
+
+            <div class="quote-panel">
+
+
+                <!-- Decorative large quotation mark.
+                     Its size and colour are controlled through CSS. -->
+
+                <span class="quote-mark">“</span>
+
+
+                <!-- Academic statement displayed inside the panel.
+                     You can replace this with an approved personal
+                     statement from your father. -->
+
+                <p>
+                    Mathematics offers a language for understanding structure, relationships and the behaviour of complex systems.
+                </p>
+
+
+                <!-- Label displayed below the academic statement. -->
+
+                <span class="quote-attribution">
+                    Academic perspective
+                </span>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+    <!-- End of the main page content. -->
+
+
+    <!-- =============================================
+         SECTION 10: WEBSITE FOOTER
+         ============================================= -->
+
+    <!-- Empty container for the website footer.
+
+         main.js automatically inserts the shared footer here.
+         The same footer is reused across every website page.
+
+         To modify the footer for the entire website,
+         edit js/main.js instead of editing each HTML file. -->
+
+    <div id="site-footer"></div>
+
+
+</body>
+
+<!-- End of all visible website content. -->
+
+</html>
+
+<!-- END OF ABOUT.HTML -->

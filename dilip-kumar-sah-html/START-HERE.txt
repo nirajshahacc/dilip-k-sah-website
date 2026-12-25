@@ -1,0 +1,9 @@
+START HERE
+
+1. Extract this folder.
+2. Open this folder in VS Code.
+3. Install the Live Server extension (Ritwick Dey) if needed.
+4. Right-click index.html and choose Open with Live Server.
+5. No npm install or Node.js command is needed.
+
+Read README.md for editing, portrait replacement and deployment instructions.
